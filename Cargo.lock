@@ -642,6 +642,7 @@ dependencies = [
  "os-plugkit",
  "os-theme",
  "os-ui",
+ "rfd",
  "serde",
  "serde_json",
  "tiny-skia",
@@ -3127,6 +3128,7 @@ dependencies = [
  "tesla",
  "tiny-skia",
  "windows-sys 0.61.2",
+ "x11rb",
  "zip",
 ]
 
